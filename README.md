@@ -82,11 +82,11 @@ npm run dev
 ### 3. Log In and Explore
 Open your browser to `http://localhost:5173` and use these demo accounts:
 
-| Role | Username / Email | Password |
-|------|------------------|----------|
-| **Admin** | `admin@uidai.gov.in` | `admin123` |
-| **Operator** | `operator@uidai.gov.in` | `operator123` |
-| **Citizen** | `citizen001` | `citizen123` |
+| Role | Username | Password |
+|------|----------|----------|
+| **Admin** | `admin` | `admin123` |
+| **Operator** | `operator1` | `operator123` |
+| **Citizen** | `citizen1` | `citizen123` |
 
 ---
 
