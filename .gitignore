@@ -54,3 +54,9 @@ Thumbs.db
 # (Uncomment below if you don't want to commit demo databases)
 # backend/audit_logs/*.jsonl
 # backend/data/infrastructure/uploaded/*
+
+# AI configs and irrelevant files
+.agents/
+CLAUDE.md
+antigravity_docs.txt
+deepseek.jsx
