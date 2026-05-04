@@ -1,4 +1,4 @@
-# 🇮🇳 ALIS — Aadhaar Lifecycle Intelligence System
+# 🛡️ ALIS: Aadhaar Lifecycle Intelligence System 📈
 
 > **A production-grade, AI-powered governance platform for Aadhaar lifecycle management, fraud detection, and resource optimization.**
 
