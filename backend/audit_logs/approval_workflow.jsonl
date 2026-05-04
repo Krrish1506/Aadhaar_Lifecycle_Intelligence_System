@@ -1,0 +1,9 @@
+{"timestamp": "2026-01-17T22:16:04.055478", "action": "CITIZEN_REQUEST", "request_id": "REQ1768688164049", "citizen_id": "CIT001", "requirements": "update1@email.com", "status": "PENDING"}
+{"timestamp": "2026-01-17T22:19:22.806494", "action": "OPERATOR_SUBMIT", "request_id": "REQ1768688164049", "citizen_id": "CIT001", "operator_id": "OPR001", "changes": "update1@email.com", "notes": "Change this Email id ,this is verified by me ", "status": "PENDING_APPROVAL"}
+{"timestamp": "2026-01-17T22:22:49.618714", "action": "ADMIN_APPROVE", "request_id": "REQ1768688164049", "citizen_id": "CIT001", "admin_id": "admin_001", "status": "APPROVED", "notes": "This ID is verified by me and changes are done \ud83e\udee1\u270c\ufe0f\ud83d\udc4d"}
+{"timestamp": "2026-01-18T18:40:27.961011", "action": "CITIZEN_REQUEST", "request_id": "REQ1768761627944", "citizen_id": "CIT001", "requirements": "Biometric Update: Does my age gets to change the bio metric data\n", "status": "PENDING"}
+{"timestamp": "2026-01-18T19:03:24.586803", "action": "ADMIN_APPROVE", "request_id": "REQ1768761627944", "citizen_id": "CIT001", "admin_id": "admin_001", "status": "APPROVED", "notes": ""}
+{"timestamp": "2026-01-18T19:03:37.078659", "action": "ADMIN_APPROVE", "request_id": "REQ1768761627944", "citizen_id": "CIT001", "admin_id": "admin_001", "status": "APPROVED", "notes": ""}
+{"timestamp": "2026-02-01T14:52:56.663996", "action": "CITIZEN_REQUEST", "request_id": "REQ1769957576650", "citizen_id": "CIT001", "requirements": "1234567890", "status": "PENDING"}
+{"timestamp": "2026-02-01T14:53:58.608420", "action": "OPERATOR_SUBMIT", "request_id": "REQ1769957576650", "citizen_id": "CIT001", "operator_id": "OPR001", "changes": "123456789", "notes": "do change this", "status": "PENDING_APPROVAL"}
+{"timestamp": "2026-05-04T20:31:00.661192", "action": "ADMIN_APPROVE", "request_id": "REQ1769957576650", "citizen_id": "CIT001", "admin_id": "ADM001", "status": "APPROVED", "notes": ""}

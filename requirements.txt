@@ -1,0 +1,36 @@
+# ----------------------------
+# FastAPI Backend (3.13 ready)
+# ----------------------------
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# ----------------------------
+# Pydantic (Rust wheels exist)
+# ----------------------------
+pydantic>=2.10.0
+pydantic-settings>=2.3.0
+
+# ----------------------------
+# Data & ML (3.13 compatible)
+# ----------------------------
+numpy>=2.2.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+statsmodels>=0.14.0
+scipy>=1.11.0
+joblib>=1.4.0
+threadpoolctl>=3.5.0
+
+# ----------------------------
+# Date / Time utilities
+# ----------------------------
+python-dateutil>=2.9.0
+pytz>=2024.1
+tzdata>=2024.1
+
+# ----------------------------
+# Core utilities
+# ----------------------------
+six>=1.16.0
+
+python-multipart>=0.0.9
